@@ -1,5 +1,5 @@
 # 🚀 Gadget Genie
-🔗 Live Demo: http://gadget-genie.infinityfreeapp.com  
+🔗 Live Demo: https://gadget-genie.infinityfree.io
 Gadget Genie is a web-based gadget recommendation system built to help users easily find the best laptops and smartphones based on their needs like budget, performance, and usage (student, gaming, coding, etc.).This project was built as a full-stack practice project to apply real-world concepts of web development using PHP and MySQL.
 
 ## 💡 Features
